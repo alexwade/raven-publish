@@ -1,0 +1,11 @@
+{
+  "name": "raven-publish",
+  "owner": { "name": "Alex D. Wade" },
+  "plugins": [
+    {
+      "name": "raven-publish",
+      "source": "./",
+      "description": "Check a MyST publication for The Stacks and send it with the raven CLI."
+    }
+  ]
+}

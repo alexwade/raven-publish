@@ -1,0 +1,10 @@
+{
+  "name": "raven-publish",
+  "version": "0.1.0",
+  "description": "Check a MyST Markdown publication for The Stacks (thestacks.org) and send it with the raven CLI: frontmatter, ORCID, MyST, file, citation and DOI checks, plus recovery from raven errors.",
+  "author": { "name": "Alex D. Wade" },
+  "homepage": "https://github.com/alexwade/raven-publish",
+  "repository": "https://github.com/alexwade/raven-publish",
+  "license": "Apache-2.0",
+  "keywords": ["the-stacks", "raven", "myst", "publishing", "orcid", "doi"]
+}
