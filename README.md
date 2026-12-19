@@ -2,7 +2,7 @@
 
 A Claude skill for publishing MyST Markdown documents to [The Stacks](https://thestacks.org) with the [`raven`](https://github.com/Astera-org/raven) command line interface (CLI).
 
-`raven pubs create` sends exactly what it is given and reports problems as exit codes and warnings. `raven-publish` checks the document first, fixes the mechanical problems (with your approval), runs `raven` for you, and recovers from `raven` errors. You stay in charge of the content and of release; the skill never releases a publication.
+`raven pubs create` sends the paper that it is given and reports problems as exit codes and warnings. `raven-publish` checks the document first, fixes the mechanical problems (with your approval), runs `raven` for you, and recovers from `raven` errors. You stay in charge of the content and of release; the skill will never publicly release a publication.
 
 ## What it checks
 
